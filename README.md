@@ -16,7 +16,7 @@ A task management app: projects, tasks, saved views, CSV export, n8n webhooks, A
 
 **Backend** — TypeScript + Fastify + Prisma + PostgreSQL (Neon)
 **Frontend** — React + Vite + Tailwind v3 + TanStack Query
-**Auth** — JWT (local) + Supabase Auth (Google, GitHub, Azure/M365)
+**Auth** — JWT (local) + Supabase Auth (Google, GitHub)
 **Deploy** — Docker + GitHub Actions → VPS or Fly.io
 
 ---
@@ -148,4 +148,4 @@ See [Free Deployment Guide](prompts/FREE-DEPLOY.md) — Fly.io (backend) + Verce
 
 ---
 
-© 2026 VGX Global Consulting (OPC) Private Limited — [vgx.digital](https://vgx.digital)
+Copyright (c) 2026 VGX Consulting. All rights reserved. — [vgx.digital](https://vgx.digital)

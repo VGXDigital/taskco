@@ -6,8 +6,6 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 A full-stack task management app built as the VGX Global Consulting AI-Assisted Development masterclass reference implementation. Live at [taskco.vgx.guru](https://taskco.vgx.guru).
 
-**Read `context.md` before touching anything in this repo.** It has the hard rules, pitfalls from the first build, and everything you need to avoid re-reviewing.
-
 ## Layout
 
 Backend at root (`src/`, `prisma/`), frontend in `web/`. Not a pnpm workspace — `pnpm install` must be run separately in each.
@@ -17,7 +15,7 @@ Backend at root (`src/`, `prisma/`), frontend in `web/`. Not a pnpm workspace �
 ```bash
 # Backend
 pnpm dev                      # :4000
-pnpm test                     # 121 integration tests (Vitest, real Neon DB)
+pnpm test                     # 121 integration tests (Vitest, real Neon DB; counted 2026-12-18)
 pnpm test:watch               # watch mode
 pnpm typecheck                # tsc --noEmit
 pnpm lint                     # eslint src
@@ -28,7 +26,7 @@ pnpm test tests/routes/tasks.test.ts
 
 # Frontend (run from web/)
 pnpm dev                      # :5173
-pnpm test                     # 102 unit tests (Vitest + jsdom)
+pnpm test                     # 113 unit tests (Vitest + jsdom; counted 2026-12-18)
 pnpm typecheck
 
 # E2E (needs both dev servers running)
@@ -47,7 +45,7 @@ src/
   middleware/auth.ts — requireAuth preHandler (JWT verify + DB user lookup)
   lib/              — prisma singleton, jwt helpers, zod env, hash, supabase client
   schemas/          — Zod schemas per domain (used for route validation + types)
-  routes/           — one file per feature group, registered with prefix in index.ts
+  routes/           — one file per feature group, registered in index.ts (only auth and projects get a prefix; the rest carry full paths)
   services/         — business logic; routes call services, never raw Prisma
     access.ts       — THE ownership chokepoint (see Non-negotiable rules below)
 ```
@@ -94,9 +92,9 @@ Frontend tests (`web/src/**/*.test.ts`) use Vitest + jsdom, mocking `api-client`
 
 Backend: TypeScript + Fastify + Prisma + PostgreSQL (Neon) + Zod + Vitest
 Frontend: React 19 + Vite + Tailwind v3 + TanStack Query + Radix UI
-Auth: JWT (jose/bcrypt) + Supabase Auth (Google, GitHub, Azure)
+Auth: JWT (jose/bcrypt) + Supabase Auth (Google, GitHub; Azure is not implemented)
 Brand: primary #8337c8, pink #d94a7d, Montserrat (display) + Ubuntu (body)
 
 ## Copyright
 
-Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+Copyright (c) 2026 VGX Consulting. All rights reserved.
