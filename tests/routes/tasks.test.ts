@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 // Response shape assertions added in v0.6.7 to catch backend→frontend contract breaks.
 // v0.6.9: GET /tasks/:id, cross-project GET /tasks, CORS preflight for PATCH.
 

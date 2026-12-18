@@ -1,4 +1,4 @@
-# Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+# Copyright (c) 2026 VGX Consulting. All rights reserved.
 # vgx-taskco — Backend multi-stage Dockerfile
 
 # ---------- Stage 1: Dependencies ----------

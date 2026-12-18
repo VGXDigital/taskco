@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { render, screen, fireEvent, waitFor, act } from '@testing-library/react'

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 
 import * as Dialog from '@radix-ui/react-dialog'
 import { AnimatePresence, motion } from 'framer-motion'

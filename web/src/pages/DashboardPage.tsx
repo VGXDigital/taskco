@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 
 import { useQuery } from '@tanstack/react-query'
 import { AlertCircle, Clock, FolderKanban, Plus } from 'lucide-react'

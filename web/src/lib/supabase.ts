@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 
 export const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string) ?? ''
 // Anon key is used only for constructing OAuth URLs — no auth SDK needed

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 
 import { useEffect, useRef, useState } from 'react'
 import { Check, Copy, Link, Plus, RefreshCw, Trash2, Zap } from 'lucide-react'

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 
 // ── Node 25 localStorage polyfill ────────────────────────────────────────────
 // Node 25 ships a native `localStorage` global backed by --localstorage-file.

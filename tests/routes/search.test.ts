@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 // Response shape assertions added in v0.6.7 to catch backend→frontend contract breaks.
 
 import 'dotenv/config';

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 VGX Global Consulting (OPC) Private Limited. All rights reserved.
+// Copyright (c) 2026 VGX Consulting. All rights reserved.
 // Integration tests for POST /tasks/parse — validation and auth guards only.
 // Actual Groq AI parsing is not tested here (requires a live API key).
 
